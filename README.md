@@ -138,6 +138,7 @@ pip install -r requirements.txt
 ```
 
 Add your API keys to a `.env` file:
+
 COINGECKO_PRO_KEY=your_key
 
 LUNARCRUSH_PRO_KEY=your_key
