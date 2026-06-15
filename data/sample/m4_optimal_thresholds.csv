@@ -1,0 +1,12 @@
+threshold,bcb_value,data_derived,changed
+drawdown_ath_cut,91.0,89.0,True
+drawdown_soft_cut,94.0,94.0,False
+drawdown_exclude,98.0,98.0,False
+max_inflation,22.0,22.0,False
+inflation_sweet_min,10.0,10.0,False
+inflation_sweet_max,15.0,15.0,False
+dev_top_n_full,10.0,30.0,True
+dev_top_n_partial,20.0,20.0,False
+momentum_bonus_threshold,50.0,-30.0,True
+whale_bonus_threshold,100.0,100.0,False
+sentiment_full_threshold,70.0,30.0,True

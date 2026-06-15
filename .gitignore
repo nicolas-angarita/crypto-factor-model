@@ -1,0 +1,24 @@
+# Secrets
+.env
+config.py
+secrets.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Data (raw cache files)
+data/raw/
+*.pkl
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Mac
+.DS_Store
+
+# Power BI temp files
+*.pbix.lock

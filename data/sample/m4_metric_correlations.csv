@@ -1,0 +1,27 @@
+cycle,metric,metric_label,corr_return,pval_return,corr_ath,pval_ath,abs_corr_return,abs_corr_ath,composite_signal,statistically_sig
+2020-2021 Cycle,drawdown_pct,Bear Market Drawdown %,0.2532,0.2119,-0.0347,0.8664,0.2532,0.0347,0.144,False
+2020-2021 Cycle,inflation_pct,Supply Inflation %,-0.1406,0.4931,-0.1161,0.5723,0.1406,0.1161,0.1284,False
+2020-2021 Cycle,momentum_90d,90-Day Momentum %,-0.2559,0.207,-0.2173,0.2862,0.2559,0.2173,0.2366,False
+2020-2021 Cycle,mc_rank,Market Cap Rank,0.2836,0.1604,-0.0888,0.6662,0.2836,0.0888,0.1862,False
+2020-2021 Cycle,dev_activity_30d,Dev Activity (Santiment),-0.1285,0.5316,0.1429,0.4862,0.1285,0.1429,0.1357,False
+2020-2021 Cycle,user_activity_30d,User/Tx Activity,-0.1219,0.5532,0.1943,0.3415,0.1219,0.1943,0.1581,False
+2020-2021 Cycle,whale_tx_30d,Whale Transactions,0.0,1.0,0.0,1.0,0.0,0.0,0.0,False
+2020-2021 Cycle,tvl_at_entry,TVL at Entry (DeFiLlama),-0.0675,0.7433,0.1455,0.4781,0.0675,0.1455,0.1065,False
+2020-2021 Cycle,galaxy_score_at_entry,Galaxy Score (LunarCrush),0.7347,0.0,0.1455,0.4781,0.7347,0.1455,0.4401,True
+2020-2021 Cycle,oi_at_entry_usd,Open Interest at Entry (Binance),0.0,1.0,0.0,1.0,0.0,0.0,0.0,False
+2020-2021 Cycle,funding_rate_at_entry,Funding Rate at Entry (Binance),0.0,1.0,0.0,1.0,0.0,0.0,0.0,False
+2020-2021 Cycle,oi_at_exit_usd,Open Interest at Exit (Binance),0.0,1.0,0.0,1.0,0.0,0.0,0.0,False
+2020-2021 Cycle,funding_rate_at_exit,Funding Rate at Exit (Binance),0.0,1.0,0.0,1.0,0.0,0.0,0.0,False
+2024-2025 Cycle,drawdown_pct,Bear Market Drawdown %,-0.1725,0.0945,-0.6683,0.0,0.1725,0.6683,0.4204,False
+2024-2025 Cycle,inflation_pct,Supply Inflation %,0.0474,0.648,-0.1229,0.2353,0.0474,0.1229,0.0852,False
+2024-2025 Cycle,momentum_90d,90-Day Momentum %,-0.1266,0.2214,0.1809,0.0794,0.1266,0.1809,0.1538,False
+2024-2025 Cycle,mc_rank,Market Cap Rank,0.0228,0.8267,-0.045,0.6649,0.0228,0.045,0.0339,False
+2024-2025 Cycle,dev_activity_30d,Dev Activity (Santiment),-0.1271,0.2196,-0.1554,0.1325,0.1271,0.1554,0.1413,False
+2024-2025 Cycle,user_activity_30d,User/Tx Activity,-0.0296,0.7759,0.1923,0.0619,0.0296,0.1923,0.1109,False
+2024-2025 Cycle,whale_tx_30d,Whale Transactions,0.0,1.0,0.0,1.0,0.0,0.0,0.0,False
+2024-2025 Cycle,tvl_at_entry,TVL at Entry (DeFiLlama),-0.065,0.5313,0.1629,0.1147,0.065,0.1629,0.114,False
+2024-2025 Cycle,galaxy_score_at_entry,Galaxy Score (LunarCrush),-0.0392,0.7064,0.0065,0.9504,0.0392,0.0065,0.0228,False
+2024-2025 Cycle,oi_at_entry_usd,Open Interest at Entry (Binance),0.0,1.0,0.0,1.0,0.0,0.0,0.0,False
+2024-2025 Cycle,funding_rate_at_entry,Funding Rate at Entry (Binance),0.0,1.0,0.0,1.0,0.0,0.0,0.0,False
+2024-2025 Cycle,oi_at_exit_usd,Open Interest at Exit (Binance),0.0,1.0,0.0,1.0,0.0,0.0,0.0,False
+2024-2025 Cycle,funding_rate_at_exit,Funding Rate at Exit (Binance),0.0,1.0,0.0,1.0,0.0,0.0,0.0,False
